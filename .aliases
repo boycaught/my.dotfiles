@@ -33,6 +33,7 @@ alias infosys='neofetch'
 alias cleannix='nix-collect-garbage'
 alias spurge='sudo purge && sleep 2 && cbonsai'
 alias imx='imessage-exporter'
+alias bbapp='npx bb-app@latest'
 
 ## FF X => FIND FILE NAMED X
 alias ff="find . -name \!:1 -print"     
