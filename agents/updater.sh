@@ -12,7 +12,7 @@ opencode
 # loop through array
 for ai_agent in "${ai_agents[@]}"
 do
-	update $ai_agent
+	$ai_agent update
 done
 
 # report completion
