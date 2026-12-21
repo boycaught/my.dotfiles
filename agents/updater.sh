@@ -16,4 +16,4 @@ do
 done
 
 # report completion
-echo "..... AI AGENTS updatesd. ...................\n"
+echo "..... AI AGENTS updated. ...................\n"
