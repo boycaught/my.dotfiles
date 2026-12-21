@@ -1,1 +1,17 @@
 #!/bin/sh
+echo "Update installed AI AGENTS ........\n"
+
+# put binaries into array
+ai_agents=(
+agy
+hermes
+claude
+opencode
+)
+# loop through array
+for ai_agent in "$ai_agents[@]}"
+do
+	update $ai_agent
+done
+# report completion
+echo "..... AI AGENTS updatesd. ...................\n"
