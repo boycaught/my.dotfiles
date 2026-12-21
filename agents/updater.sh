@@ -8,10 +8,12 @@ hermes
 claude
 opencode
 )
+
 # loop through array
 for ai_agent in "{$ai_agents[@]}"
 do
 	update $ai_agent
 done
+
 # report completion
 echo "..... AI AGENTS updatesd. ...................\n"
