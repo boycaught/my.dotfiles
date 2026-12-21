@@ -10,7 +10,7 @@ opencode
 )
 
 # loop through array
-for ai_agent in "{$ai_agents[@]}"
+for ai_agent in "${ai_agents[@]}"
 do
 	update $ai_agent
 done
