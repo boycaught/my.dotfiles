@@ -7,6 +7,7 @@ agy
 hermes
 claude
 opencode
+pi
 )
 
 # loop through array
