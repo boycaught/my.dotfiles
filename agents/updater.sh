@@ -13,7 +13,7 @@ pi
 # loop through array
 for ai_agent in "${ai_agents[@]}"
 do
-	echo "Now updating $ai_agent: " && $ai_agent update
+	echo "---------\n >>> Now updating $ai_agent :\n---------\n" && $ai_agent update
 done
 
 # report completion
