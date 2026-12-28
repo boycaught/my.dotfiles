@@ -13,7 +13,7 @@ pi
 # loop through array
 for ai_agent in "${ai_agents[@]}"
 do
-	$ai_agent update
+	echo "No updating " && $ai_agent && ":\n" && $ai_agent update
 done
 
 # report completion
